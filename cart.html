@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fashion Website</title>
+    <!-- ===================== CSS =================== -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- ================== FONTS ================== -->
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@100;300;400;500;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Patrick+Hand&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- ======================= ICONS ======================== -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/remixicon/fonts/remixicon.css">
+</head>
+<body>
+    <!-- ====================== HEADER ===================== -->
+    <header>
+        <div class="header_container">
+            <div class="header_part_1">
+                <h2>Fashion World</h2>
+            </div>
+            <div class="header_part_2">
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="categories.html">Categories</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="contact.html">contact</a></li>
+                </ul>
+            </div>
+            <div class="header_part_3">
+                <i class="ri-shopping-cart-2-line header_cart_active" onclick="window.location.href='cart.html'"></i>
+                <i class="ri-account-circle-line" id="open-user-container"></i>
+                <button id="open-login-container">Login</button>
+            </div>
+        </div>
+    </header>
+
+    <!-- ===================== USER ===================== -->
+    <section class="user_container" id="user-container">
+        <i class="ri-close-line close-user-container"></i>
+        <h2>Welcome to</h2>
+        <h3>Luxury Fashion World</h3>
+        <p>Please Enter Your Mobile Number</p>
+        <div>
+            <i class="ri-phone-line"></i>
+            <h4>+91 </h4>
+            <p>| Mobile number</p>
+        </div>
+        <h5>Use E-Mail</h5>
+        <h4>This site is protected by reCAPTCHA</h4>
+        <h4>and the Google <a href="https://policies.google.com/privacy" target="_blank">Privacy Policy</a> and <a href="https://policies.google.com/terms" target="_blank">Terms of Service</a></h4>
+        <h4>apply. On Clicking Continue, </h4>
+        <h4>I agree to <a href="https://www.tatacliq.com/terms-of-use" target="_blank">Terms of Service</a> & <a href="https://www.tatacliq.com/privacy-policy" target="_blank">Privacy Policy</a></h4>
+        <div>
+            <button class="close-user-container">Continue</button>
+        </div>
+    </section>
+
+    <!-- ===================== LOGIN ===================== -->
+    <section class="login_container" id="login-container">
+        <i class="ri-close-line close-login-container"></i>
+        <h2>LOGIN</h2>
+        <p>How to I started lorem Ipsum dolor At?</p>
+        <div class="login_container_flex">
+            <i class="ri-user-line"></i>
+            <h3>Username</h3>
+        </div>
+        <div class="login_container_flex">
+            <i class="ri-lock-fill"></i>
+            <h3>Password</h3>
+        </div>
+        <div>
+            <button class="close-login-container">Login</button>
+        </div>
+        <div class="login_container_flex_1">
+            <div></div>
+            <h4>or continue with</h4>
+            <div></div>
+        </div>
+        <div class="login_container_flex">
+            <i class="ri-google-fill" style="color: #f44538;"></i>
+            <h3>Continue with google</h3>
+        </div>
+        <div class="login_container_flex">
+            <i class="ri-apple-fill"></i>
+            <h3>Continue with Apple</h3>
+        </div>
+    </section>
+
+    <!-- ===================== CART SECTION ===================== -->
+    <section class="cart_section">
+        <h2>Shopping Cart</h2>
+        <h3>Your Cart</h3>
+        <div class="cart_section_container">
+            <div class="cart_section_left">
+                <div class="cart_section_left_blog">
+                    <div>
+                        <img src="assets/cart_page_image_1.jpg" alt="Wireless Headphones">
+                    </div>
+                    <div>
+                        <h2>Wireless Headphones</h2>
+                        <h3>Black, Noise Cancelling</h3>
+                        <div class="cart_section_left_blog_flex">
+                            <div>
+                                <button class="cart_decrease">-</button>
+                                <button class="cart_quantity">1</button>
+                                <button class="cart_increase">+</button>
+                            </div>
+                            <div>
+                                <i class="ri-delete-bin-line"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <div>
+                        <h2>$199.98</h2>
+                    </div>
+                </div>
+                <div class="cart_section_left_blog">
+                    <div>
+                        <img src="assets/cart_page_image_2.jpg" alt="Smartwatch">
+                    </div>
+                    <div>
+                        <h2>Smartwatch</h2>
+                        <h3>Silver, 42mm</h3>
+                        <div class="cart_section_left_blog_flex">
+                            <div>
+                                <button class="cart_decrease">-</button>
+                                <button class="cart_quantity">1</button>
+                                <button class="cart_increase">+</button>
+                            </div>
+                            <div>
+                                <i class="ri-delete-bin-line"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <div>
+                        <h2>$249.00</h2>
+                    </div>
+                </div>
+            </div>
+            <div class="cart_section_right">
+                <h2>Price Breakdown</h2>
+                <div>
+                    <h3>Subtotal</h3>
+                    <h3>$628.95</h3>
+                </div>
+                <div>
+                    <h3>Tax (8%)</h3>
+                    <h3>$50.32</h3>
+                </div>
+                <div>
+                    <h3>Shipping</h3>
+                    <h3>$15.00</h3>
+                </div>
+                <div>
+                    <h4>Total</h4>
+                    <h4>$694.27</h4>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===================== FOOTER ===================== -->
+    <footer>
+        <div class="footer_container">
+            <div class="footer_parts">
+                <h2>LUXE.</h2>
+                <p>
+                    Premium fashion for the modern connoisseur. Elevate your style with our curated collections.
+                </p>
+                <div>
+                    <i class="ri-facebook-circle-fill"></i>
+                    <i class="fa-brands fa-instagram"></i>
+                    <i class="ri-twitter-fill"></i>
+                    <i class="ri-facebook-fill"></i>
+                </div>
+            </div>
+            <div class="footer_parts">
+                <h2>Shop</h2>
+                <h3>Women</h3>
+                <h3>Men</h3>
+                <h3>Accessories</h3>
+                <h3>New Arrivals</h3>
+                <h3>Sale</h3>
+            </div>
+            <div class="footer_parts">
+                <h2>Help</h2>
+                <h3>Customer Service</h3>
+                <h3>My Account</h3>
+                <h3>Find a Store</h3>
+                <h3>Shipping & Returns</h3>
+                <h3>FAQ</h3>
+            </div>
+            <div class="footer_parts">
+                <h2>About</h2>
+                <h3>Our Story</h3>
+                <h3>Careers</h3>
+                <h3>Corporate Responsibility</h3>
+                <h3>Press</h3>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ===================== JAVASCRIPT ===================== -->
+    <script src="script.js"></script>
+</body>
+</html>

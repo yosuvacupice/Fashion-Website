@@ -1,0 +1,1772 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fashion Website</title>
+    <!-- ===================== CSS =================== -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- ================== FONTS ================== -->
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@100;300;400;500;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Patrick+Hand&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- ======================= ICONS ======================== -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/remixicon/fonts/remixicon.css">
+</head>
+<body>
+    <!-- ====================== HEADER ===================== -->
+    <header>
+        <div class="header_container">
+            <div class="header_part_1">
+                <h2>Fashion World</h2>
+            </div>
+            <div class="header_part_2">
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="categories.html" class="header_link_active">Categories</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="contact.html">contact</a></li>
+                </ul>
+            </div>
+            <div class="header_part_3">
+                <i class="ri-shopping-cart-2-line" onclick="window.location.href='cart.html'"></i>
+                <i class="ri-account-circle-line" id="open-user-container"></i>
+                <button id="open-login-container">Login</button>
+            </div>
+        </div>
+    </header>
+
+    <!-- ===================== USER ===================== -->
+    <section class="user_container" id="user-container">
+        <i class="ri-close-line close-user-container"></i>
+        <h2>Welcome to</h2>
+        <h3>Luxury Fashion World</h3>
+        <p>Please Enter Your Mobile Number</p>
+        <div>
+            <i class="ri-phone-line"></i>
+            <h4>+91 </h4>
+            <p>| Mobile number</p>
+        </div>
+        <h5>Use E-Mail</h5>
+        <h4>This site is protected by reCAPTCHA</h4>
+        <h4>and the Google <a href="https://policies.google.com/privacy" target="_blank">Privacy Policy</a> and <a href="https://policies.google.com/terms" target="_blank">Terms of Service</a></h4>
+        <h4>apply. On Clicking Continue, </h4>
+        <h4>I agree to <a href="https://www.tatacliq.com/terms-of-use" target="_blank">Terms of Service</a> & <a href="https://www.tatacliq.com/privacy-policy" target="_blank">Privacy Policy</a></h4>
+        <div>
+            <button class="close-user-container">Continue</button>
+        </div>
+    </section>
+
+    <!-- ===================== LOGIN ===================== -->
+    <section class="login_container" id="login-container">
+        <i class="ri-close-line close-login-container"></i>
+        <h2>LOGIN</h2>
+        <p>How to I started lorem Ipsum dolor At?</p>
+        <div class="login_container_flex">
+            <i class="ri-user-line"></i>
+            <h3>Username</h3>
+        </div>
+        <div class="login_container_flex">
+            <i class="ri-lock-fill"></i>
+            <h3>Password</h3>
+        </div>
+        <div>
+            <button class="close-login-container">Login</button>
+        </div>
+        <div class="login_container_flex_1">
+            <div></div>
+            <h4>or continue with</h4>
+            <div></div>
+        </div>
+        <div class="login_container_flex">
+            <i class="ri-google-fill" style="color: #f44538;"></i>
+            <h3>Continue with google</h3>
+        </div>
+        <div class="login_container_flex">
+            <i class="ri-apple-fill"></i>
+            <h3>Continue with Apple</h3>
+        </div>
+    </section>
+
+    <!-- ===================== CATEGORIES ===================== -->
+    <section class="categories_section">
+        <div class="categories_top_buttons">
+            <button class="category_btn active" data-category="all">All/</button>
+            <button class="category_btn" data-category="modern">Modern/</button>
+            <button class="category_btn" data-category="traditional">Traditional/</button>
+            <button class="category_btn" data-category="casual">Casual/</button>
+            <button class="category_btn" data-category="formal">Formals</button>
+        </div>
+
+        <div class="categories_section_container">
+            <div class="categories_section_left">
+                <h2>Categories</h2>
+                <button class="gender_btn active" data-gender="all">All</button>
+                <button class="gender_btn" data-gender="men">Men</button>
+                <button class="gender_btn" data-gender="women">Women</button>
+                <button class="gender_btn" data-gender="kids">Kids</button>
+                <div>
+                    <h3>S</h3>
+                    <h3>L</h3>
+                </div>
+                <div>
+                    <h3>M</h3>
+                    <h3>XL</h3>
+                </div>
+                <div>
+                    <h3>XXL</h3>
+                    <h3>XXXL</h3>
+                </div>
+            </div>
+            <div class="categories_section_right">
+                <div class="categories_section_right_blog"
+                    data-category="modern"
+                    data-gender="men">
+                    <button class="buy_now_btn">Buy Now</button>
+                    <i class="ri-poker-hearts-fill"></i>
+                    <img src="assets/Frame 2800.jpg" alt="T-Shirt & jean">
+                    <div>
+                        <h2>T-Shirt & jean</h2>
+                        <h2>$800</h2>
+                    </div>
+                    <p>Casual wear</p>
+                </div>
+                <div class="categories_section_right_blog"
+                    data-category="modern"
+                    data-gender="men">
+                    <button class="buy_now_btn">Buy Now</button>
+                    <i class="ri-poker-hearts-fill"></i>
+                    <img src="assets/Frame 2800.jpg" alt="T-Shirt & jean">
+                    <div>
+                        <h2>T-Shirt & jean</h2>
+                        <h2>$800</h2>
+                    </div>
+                    <p>Casual wear</p>
+                </div>
+                <div class="categories_section_right_blog"
+                    data-category="modern"
+                    data-gender="men">
+                    <button class="buy_now_btn">Buy Now</button>
+                    <i class="ri-poker-hearts-fill"></i>
+                    <img src="assets/Frame 2696.jpg" alt="T-Shirt & jean">
+                    <div>
+                        <h2>T-Shirt & jean</h2>
+                        <h2>$800</h2>
+                    </div>
+                    <p>Casual wear</p>
+                </div>
+                <div class="categories_section_right_blog"
+                    data-category="modern"
+                    data-gender="men">
+                    <button class="buy_now_btn">Buy Now</button>
+                    <i class="ri-poker-hearts-fill"></i>
+                    <img src="assets/Frame 2699.jpg" alt="T-Shirt & jean">
+                    <div>
+                        <h2>T-Shirt & jean</h2>
+                        <h2>$800</h2>
+                    </div>
+                    <p>Casual wear</p>
+                </div>
+                <div class="categories_section_right_blog"
+                    data-category="modern"
+                    data-gender="men">
+                    <button class="buy_now_btn">Buy Now</button>
+                    <i class="ri-poker-hearts-fill"></i>
+                    <img src="assets/Frame 2699.jpg" alt="T-Shirt & jean">
+                    <div>
+                        <h2>T-Shirt & jean</h2>
+                        <h2>$800</h2>
+                    </div>
+                    <p>Casual wear</p>
+                </div>
+                <div class="categories_section_right_blog"
+                    data-category="modern"
+                    data-gender="men">
+                    <button class="buy_now_btn">Buy Now</button>
+                    <i class="ri-poker-hearts-fill"></i>
+                    <img src="assets/categories_modern_men_image_1.jpg" alt="T-Shirt & jean">
+                    <div>
+                        <h2>T-Shirt & jean</h2>
+                        <h2>$800</h2>
+                    </div>
+                    <p>Casual wear</p>
+                </div>
+                <div class="categories_section_right_blog"
+                    data-category="modern"
+                    data-gender="men">
+                    <button class="buy_now_btn">Buy Now</button>
+                    <i class="ri-poker-hearts-fill"></i>
+                    <img src="assets/categories_modern_men_image_2.jpg" alt="T-Shirt & jean">
+                    <div>
+                        <h2>T-Shirt & jean</h2>
+                        <h2>$800</h2>
+                    </div>
+                    <p>Casual wear</p>
+                </div>
+                <div class="categories_section_right_blog"
+                    data-category="modern"
+                    data-gender="men">
+                    <button class="buy_now_btn">Buy Now</button>
+                    <i class="ri-poker-hearts-fill"></i>
+                    <img src="assets/Frame 2704.jpg" alt="T-Shirt & jean">
+                    <div>
+                        <h2>T-Shirt & jean</h2>
+                        <h2>$800</h2>
+                    </div>
+                    <p>Casual wear</p>
+                </div>
+                <div class="categories_section_right_blog"
+                    data-category="modern"
+                    data-gender="men">
+                    <button class="buy_now_btn">Buy Now</button>
+                    <i class="ri-poker-hearts-fill"></i>
+                    <img src="assets/Frame 2704.jpg" alt="T-Shirt & jean">
+                    <div>
+                        <h2>T-Shirt & jean</h2>
+                        <h2>$800</h2>
+                    </div>
+                    <p>Casual wear</p>
+                </div>
+                <div class="categories_section_right_blog"
+                    data-category="modern"
+                    data-gender="men">
+                    <button class="buy_now_btn">Buy Now</button>
+                    <i class="ri-poker-hearts-fill"></i>
+                    <img src="assets/categories_modern_men_image_2.jpg" alt="T-Shirt & jean">
+                    <div>
+                        <h2>T-Shirt & jean</h2>
+                        <h2>$800</h2>
+                    </div>
+                    <p>Casual wear</p>
+                </div>
+                <div class="categories_section_right_blog"
+                    data-category="modern"
+                    data-gender="men">
+                    <button class="buy_now_btn">Buy Now</button>
+                    <i class="ri-poker-hearts-fill"></i>
+                    <img src="assets/Frame 2704.jpg" alt="T-Shirt & jean">
+                    <div>
+                        <h2>T-Shirt & jean</h2>
+                        <h2>$800</h2>
+                    </div>
+                    <p>Casual wear</p>
+                </div>
+                <div class="categories_section_right_blog"
+                    data-category="modern"
+                    data-gender="men">
+                    <button class="buy_now_btn">Buy Now</button>
+                    <i class="ri-poker-hearts-fill"></i>
+                    <img src="assets/Frame 2704.jpg" alt="T-Shirt & jean">
+                    <div>
+                        <h2>T-Shirt & jean</h2>
+                        <h2>$800</h2>
+                    </div>
+                    <p>Casual wear</p>
+                </div>
+                <!-- =============== MODERN(WOMEN) =============== -->
+                <div class="categories_section_right_blog"
+                    data-category="modern"
+                    data-gender="women">
+                    <button class="buy_now_btn">Buy Now</button>
+                    <i class="ri-poker-hearts-fill"></i>
+                    <img src="assets/Frame 2697.jpg" alt="T-Shirt & jean">
+                    <div>
+                        <h2>T-Shirt & jean</h2>
+                        <h2>$800</h2>
+                    </div>
+                    <p>Casual wear</p>
+                </div>
+                <div class="categories_section_right_blog"
+                    data-category="modern"
+                    data-gender="women">
+                    <button class="buy_now_btn">Buy Now</button>
+                    <i class="ri-poker-hearts-fill"></i>
+                    <img src="assets/Frame 2697.jpg" alt="T-Shirt & jean">
+                    <div>
+                        <h2>T-Shirt & jean</h2>
+                        <h2>$800</h2>
+                    </div>
+                    <p>Casual wear</p>
+                </div>
+                <div class="categories_section_right_blog"
+                    data-category="modern"
+                    data-gender="women">
+                    <button class="buy_now_btn">Buy Now</button>
+                    <i class="ri-poker-hearts-fill"></i>
+                    <img src="assets/Frame 2810.jpg" alt="T-Shirt & jean">
+                    <div>
+                        <h2>T-Shirt & jean</h2>
+                        <h2>$800</h2>
+                    </div>
+                    <p>Casual wear</p>
+                </div>
+                <div class="categories_section_right_blog"
+                    data-category="modern"
+                    data-gender="women">
+                    <button class="buy_now_btn">Buy Now</button>
+                    <i class="ri-poker-hearts-fill"></i>
+                    <img src="assets/Frame 2809.jpg" alt="T-Shirt & jean">
+                    <div>
+                        <h2>T-Shirt & jean</h2>
+                        <h2>$800</h2>
+                    </div>
+                    <p>Casual wear</p>
+                </div>
+                <div class="categories_section_right_blog"
+                    data-category="modern"
+                    data-gender="women">
+                    <button class="buy_now_btn">Buy Now</button>
+                    <i class="ri-poker-hearts-fill"></i>
+                    <img src="assets/Frame 2809.jpg" alt="T-Shirt & jean">
+                    <div>
+                        <h2>T-Shirt & jean</h2>
+                        <h2>$800</h2>
+                    </div>
+                    <p>Casual wear</p>
+                </div>
+                <div class="categories_section_right_blog"
+                    data-category="modern"
+                    data-gender="women">
+                    <button class="buy_now_btn">Buy Now</button>
+                    <i class="ri-poker-hearts-fill"></i>
+                    <img src="assets/Frame 2811.jpg" alt="T-Shirt & jean">
+                    <div>
+                        <h2>T-Shirt & jean</h2>
+                        <h2>$800</h2>
+                    </div>
+                    <p>Casual wear</p>
+                </div>
+                <div class="categories_section_right_blog"
+                    data-category="modern"
+                    data-gender="women">
+                    <button class="buy_now_btn">Buy Now</button>
+                    <i class="ri-poker-hearts-fill"></i>
+                    <img src="assets/Frame 2807.jpg" alt="T-Shirt & jean">
+                    <div>
+                        <h2>T-Shirt & jean</h2>
+                        <h2>$800</h2>
+                    </div>
+                    <p>Casual wear</p>
+                </div>
+                <div class="categories_section_right_blog"
+                    data-category="modern"
+                    data-gender="women">
+                    <button class="buy_now_btn">Buy Now</button>
+                    <i class="ri-poker-hearts-fill"></i>
+                    <img src="assets/Frame 2807.jpg" alt="T-Shirt & jean">
+                    <div>
+                        <h2>T-Shirt & jean</h2>
+                        <h2>$800</h2>
+                    </div>
+                    <p>Casual wear</p>
+                </div>
+                <div class="categories_section_right_blog"
+                    data-category="modern"
+                    data-gender="women">
+                    <button class="buy_now_btn">Buy Now</button>
+                    <i class="ri-poker-hearts-fill"></i>
+                    <img src="assets/Frame 2705.jpg" alt="T-Shirt & jean">
+                    <div>
+                        <h2>T-Shirt & jean</h2>
+                        <h2>$800</h2>
+                    </div>
+                    <p>Casual wear</p>
+                </div>
+                <div class="categories_section_right_blog"
+                    data-category="modern"
+                    data-gender="women">
+                    <button class="buy_now_btn">Buy Now</button>
+                    <i class="ri-poker-hearts-fill"></i>
+                    <img src="assets/Frame 2807.jpg" alt="T-Shirt & jean">
+                    <div>
+                        <h2>T-Shirt & jean</h2>
+                        <h2>$800</h2>
+                    </div>
+                    <p>Casual wear</p>
+                </div>
+                <div class="categories_section_right_blog"
+                    data-category="modern"
+                    data-gender="women">
+                    <button class="buy_now_btn">Buy Now</button>
+                    <i class="ri-poker-hearts-fill"></i>
+                    <img src="assets/Frame 2807.jpg" alt="T-Shirt & jean">
+                    <div>
+                        <h2>T-Shirt & jean</h2>
+                        <h2>$800</h2>
+                    </div>
+                    <p>Casual wear</p>
+                </div>
+                <div class="categories_section_right_blog"
+                    data-category="modern"
+                    data-gender="women">
+                    <button class="buy_now_btn">Buy Now</button>
+                    <i class="ri-poker-hearts-fill"></i>
+                    <img src="assets/Frame 2705.jpg" alt="T-Shirt & jean">
+                    <div>
+                        <h2>T-Shirt & jean</h2>
+                        <h2>$800</h2>
+                    </div>
+                    <p>Casual wear</p>
+                </div>
+                <!-- ===================== MODERN(KIDS) ===================== -->
+                <div class="categories_section_right_blog"
+                    data-category="modern"
+                    data-gender="kids">
+                    <button class="buy_now_btn">Buy Now</button>
+                    <i class="ri-poker-hearts-fill"></i>
+                    <img src="assets/Frame 2812.jpg" alt="T-Shirt & jean">
+                    <div>
+                        <h2>T-Shirt & jean</h2>
+                        <h2>$800</h2>
+                    </div>
+                    <p>Casual wear</p>
+                </div>
+                <div class="categories_section_right_blog"
+                    data-category="modern"
+                    data-gender="kids">
+                    <button class="buy_now_btn">Buy Now</button>
+                    <i class="ri-poker-hearts-fill"></i>
+                    <img src="assets/Frame 2812.jpg" alt="T-Shirt & jean">
+                    <div>
+                        <h2>T-Shirt & jean</h2>
+                        <h2>$800</h2>
+                    </div>
+                    <p>Casual wear</p>
+                </div>
+                <div class="categories_section_right_blog"
+                    data-category="modern"
+                    data-gender="kids">
+                    <button class="buy_now_btn">Buy Now</button>
+                    <i class="ri-poker-hearts-fill"></i>
+                    <img src="assets/Frame 2813.jpg" alt="T-Shirt & jean">
+                    <div>
+                        <h2>T-Shirt & jean</h2>
+                        <h2>$800</h2>
+                    </div>
+                    <p>Casual wear</p>
+                </div>
+                <div class="categories_section_right_blog"
+                    data-category="modern"
+                    data-gender="kids">
+                    <button class="buy_now_btn">Buy Now</button>
+                    <i class="ri-poker-hearts-fill"></i>
+                    <img src="assets/Frame 2703.jpg" alt="T-Shirt & jean">
+                    <div>
+                        <h2>T-Shirt & jean</h2>
+                        <h2>$800</h2>
+                    </div>
+                    <p>Casual wear</p>
+                </div>
+                <div class="categories_section_right_blog"
+                    data-category="modern"
+                    data-gender="kids">
+                    <button class="buy_now_btn">Buy Now</button>
+                    <i class="ri-poker-hearts-fill"></i>
+                    <img src="assets/Frame 2703.jpg" alt="T-Shirt & jean">
+                    <div>
+                        <h2>T-Shirt & jean</h2>
+                        <h2>$800</h2>
+                    </div>
+                    <p>Casual wear</p>
+                </div>
+                <div class="categories_section_right_blog"
+                    data-category="modern"
+                    data-gender="kids">
+                    <button class="buy_now_btn">Buy Now</button>
+                    <i class="ri-poker-hearts-fill"></i>
+                    <img src="assets/Frame 2816.jpg" alt="T-Shirt & jean">
+                    <div>
+                        <h2>T-Shirt & jean</h2>
+                        <h2>$800</h2>
+                    </div>
+                    <p>Casual wear</p>
+                </div>
+                <div class="categories_section_right_blog"
+                    data-category="modern"
+                    data-gender="kids">
+                    <button class="buy_now_btn">Buy Now</button>
+                    <i class="ri-poker-hearts-fill"></i>
+                    <img src="assets/Frame 2816.jpg" alt="T-Shirt & jean">
+                    <div>
+                        <h2>T-Shirt & jean</h2>
+                        <h2>$800</h2>
+                    </div>
+                    <p>Casual wear</p>
+                </div>
+                <div class="categories_section_right_blog"
+                    data-category="modern"
+                    data-gender="kids">
+                    <button class="buy_now_btn">Buy Now</button>
+                    <i class="ri-poker-hearts-fill"></i>
+                    <img src="assets/Frame 2814.jpg" alt="T-Shirt & jean">
+                    <div>
+                        <h2>T-Shirt & jean</h2>
+                        <h2>$800</h2>
+                    </div>
+                    <p>Casual wear</p>
+                </div>
+                <div class="categories_section_right_blog"
+                    data-category="modern"
+                    data-gender="kids">
+                    <button class="buy_now_btn">Buy Now</button>
+                    <i class="ri-poker-hearts-fill"></i>
+                    <img src="assets/Frame 2815.jpg" alt="T-Shirt & jean">
+                    <div>
+                        <h2>T-Shirt & jean</h2>
+                        <h2>$800</h2>
+                    </div>
+                    <p>Casual wear</p>
+                </div>
+                <div class="categories_section_right_blog"
+                    data-category="modern"
+                    data-gender="kids">
+                    <button class="buy_now_btn">Buy Now</button>
+                    <i class="ri-poker-hearts-fill"></i>
+                    <img src="assets/Frame 2816.jpg" alt="T-Shirt & jean">
+                    <div>
+                        <h2>T-Shirt & jean</h2>
+                        <h2>$800</h2>
+                    </div>
+                    <p>Casual wear</p>
+                </div>
+                <div class="categories_section_right_blog"
+                    data-category="modern"
+                    data-gender="kids">
+                    <button class="buy_now_btn">Buy Now</button>
+                    <i class="ri-poker-hearts-fill"></i>
+                    <img src="assets/Frame 2814.jpg" alt="T-Shirt & jean">
+                    <div>
+                        <h2>T-Shirt & jean</h2>
+                        <h2>$800</h2>
+                    </div>
+                    <p>Casual wear</p>
+                </div>
+                <div class="categories_section_right_blog"
+                    data-category="modern"
+                    data-gender="kids">
+                    <button class="buy_now_btn">Buy Now</button>
+                    <i class="ri-poker-hearts-fill"></i>
+                    <img src="assets/Frame 2815.jpg" alt="T-Shirt & jean">
+                    <div>
+                        <h2>T-Shirt & jean</h2>
+                        <h2>$800</h2>
+                    </div>
+                    <p>Casual wear</p>
+                </div>
+                <!-- ===================== TRADITIONAL(MEN) ===================== -->
+                <div class="categories_section_right_blog"
+                    data-category="traditional"
+                    data-gender="men">
+                    <button class="buy_now_btn">Buy Now</button>
+                    <i class="ri-poker-hearts-fill"></i>
+                    <img src="assets/Frame 2802.jpg" alt="T-Shirt & jean">
+                    <div>
+                        <h2>T-Shirt & jean</h2>
+                        <h2>$800</h2>
+                    </div>
+                    <p>Casual wear</p>
+                </div>
+                <div class="categories_section_right_blog"
+                    data-category="traditional"
+                    data-gender="men">
+                    <button class="buy_now_btn">Buy Now</button>
+                    <i class="ri-poker-hearts-fill"></i>
+                    <img src="assets/Frame 2835.jpg" alt="T-Shirt & jean">
+                    <div>
+                        <h2>T-Shirt & jean</h2>
+                        <h2>$800</h2>
+                    </div>
+                    <p>Casual wear</p>
+                </div>
+                <div class="categories_section_right_blog"
+                    data-category="traditional"
+                    data-gender="men">
+                    <button class="buy_now_btn">Buy Now</button>
+                    <i class="ri-poker-hearts-fill"></i>
+                    <img src="assets/Frame 2833.jpg" alt="T-Shirt & jean">
+                    <div>
+                        <h2>T-Shirt & jean</h2>
+                        <h2>$800</h2>
+                    </div>
+                    <p>Casual wear</p>
+                </div>
+                <div class="categories_section_right_blog"
+                    data-category="traditional"
+                    data-gender="men">
+                    <button class="buy_now_btn">Buy Now</button>
+                    <i class="ri-poker-hearts-fill"></i>
+                    <img src="assets/Frame 2834.jpg" alt="T-Shirt & jean">
+                    <div>
+                        <h2>T-Shirt & jean</h2>
+                        <h2>$800</h2>
+                    </div>
+                    <p>Casual wear</p>
+                </div>
+                <div class="categories_section_right_blog"
+                    data-category="traditional"
+                    data-gender="men">
+                    <button class="buy_now_btn">Buy Now</button>
+                    <i class="ri-poker-hearts-fill"></i>
+                    <img src="assets/Frame 2834.jpg" alt="T-Shirt & jean">
+                    <div>
+                        <h2>T-Shirt & jean</h2>
+                        <h2>$800</h2>
+                    </div>
+                    <p>Casual wear</p>
+                </div>
+                <div class="categories_section_right_blog"
+                    data-category="traditional"
+                    data-gender="men">
+                    <button class="buy_now_btn">Buy Now</button>
+                    <i class="ri-poker-hearts-fill"></i>
+                    <img src="assets/Frame 2802.jpg" alt="T-Shirt & jean">
+                    <div>
+                        <h2>T-Shirt & jean</h2>
+                        <h2>$800</h2>
+                    </div>
+                    <p>Casual wear</p>
+                </div>
+                <div class="categories_section_right_blog"
+                    data-category="traditional"
+                    data-gender="men">
+                    <button class="buy_now_btn">Buy Now</button>
+                    <i class="ri-poker-hearts-fill"></i>
+                    <img src="assets/Frame 2833.jpg" alt="T-Shirt & jean">
+                    <div>
+                        <h2>T-Shirt & jean</h2>
+                        <h2>$800</h2>
+                    </div>
+                    <p>Casual wear</p>
+                </div>
+                <div class="categories_section_right_blog"
+                    data-category="traditional"
+                    data-gender="men">
+                    <button class="buy_now_btn">Buy Now</button>
+                    <i class="ri-poker-hearts-fill"></i>
+                    <img src="assets/Frame 2802.jpg" alt="T-Shirt & jean">
+                    <div>
+                        <h2>T-Shirt & jean</h2>
+                        <h2>$800</h2>
+                    </div>
+                    <p>Casual wear</p>
+                </div>
+                <div class="categories_section_right_blog"
+                    data-category="traditional"
+                    data-gender="men">
+                    <button class="buy_now_btn">Buy Now</button>
+                    <i class="ri-poker-hearts-fill"></i>
+                    <img src="assets/Frame 2835.jpg" alt="T-Shirt & jean">
+                    <div>
+                        <h2>T-Shirt & jean</h2>
+                        <h2>$800</h2>
+                    </div>
+                    <p>Casual wear</p>
+                </div>
+                <div class="categories_section_right_blog"
+                    data-category="traditional"
+                    data-gender="men">
+                    <button class="buy_now_btn">Buy Now</button>
+                    <i class="ri-poker-hearts-fill"></i>
+                    <img src="assets/Frame 2834.jpg" alt="T-Shirt & jean">
+                    <div>
+                        <h2>T-Shirt & jean</h2>
+                        <h2>$800</h2>
+                    </div>
+                    <p>Casual wear</p>
+                </div>
+                <div class="categories_section_right_blog"
+                    data-category="traditional"
+                    data-gender="men">
+                    <button class="buy_now_btn">Buy Now</button>
+                    <i class="ri-poker-hearts-fill"></i>
+                    <img src="assets/Frame 2802.jpg" alt="T-Shirt & jean">
+                    <div>
+                        <h2>T-Shirt & jean</h2>
+                        <h2>$800</h2>
+                    </div>
+                    <p>Casual wear</p>
+                </div>
+                <div class="categories_section_right_blog"
+                    data-category="traditional"
+                    data-gender="men">
+                    <button class="buy_now_btn">Buy Now</button>
+                    <i class="ri-poker-hearts-fill"></i>
+                    <img src="assets/Frame 2835.jpg" alt="T-Shirt & jean">
+                    <div>
+                        <h2>T-Shirt & jean</h2>
+                        <h2>$800</h2>
+                    </div>
+                    <p>Casual wear</p>
+                </div>
+                <!-- ===================== TRADITIONAL(WOMEN) ===================== -->
+                <div class="categories_section_right_blog"
+                    data-category="traditional"
+                    data-gender="women">
+                    <button class="buy_now_btn">Buy Now</button>
+                    <i class="ri-poker-hearts-fill"></i>
+                    <img src="assets/Frame 2803.jpg" alt="T-Shirt & jean">
+                    <div>
+                        <h2>T-Shirt & jean</h2>
+                        <h2>$800</h2>
+                    </div>
+                    <p>Casual wear</p>
+                </div>
+                <div class="categories_section_right_blog"
+                    data-category="traditional"
+                    data-gender="women">
+                    <button class="buy_now_btn">Buy Now</button>
+                    <i class="ri-poker-hearts-fill"></i>
+                    <img src="assets/Frame 2838.jpg" alt="T-Shirt & jean">
+                    <div>
+                        <h2>T-Shirt & jean</h2>
+                        <h2>$800</h2>
+                    </div>
+                    <p>Casual wear</p>
+                </div>
+                <div class="categories_section_right_blog"
+                    data-category="traditional"
+                    data-gender="women">
+                    <button class="buy_now_btn">Buy Now</button>
+                    <i class="ri-poker-hearts-fill"></i>
+                    <img src="assets/Frame 2838.jpg" alt="T-Shirt & jean">
+                    <div>
+                        <h2>T-Shirt & jean</h2>
+                        <h2>$800</h2>
+                    </div>
+                    <p>Casual wear</p>
+                </div>
+                <div class="categories_section_right_blog"
+                    data-category="traditional"
+                    data-gender="women">
+                    <button class="buy_now_btn">Buy Now</button>
+                    <i class="ri-poker-hearts-fill"></i>
+                    <img src="assets/Frame 2839.jpg" alt="T-Shirt & jean">
+                    <div>
+                        <h2>T-Shirt & jean</h2>
+                        <h2>$800</h2>
+                    </div>
+                    <p>Casual wear</p>
+                </div>
+                <div class="categories_section_right_blog"
+                    data-category="traditional"
+                    data-gender="women">
+                    <button class="buy_now_btn">Buy Now</button>
+                    <i class="ri-poker-hearts-fill"></i>
+                    <img src="assets/Frame 2840.jpg" alt="T-Shirt & jean">
+                    <div>
+                        <h2>T-Shirt & jean</h2>
+                        <h2>$800</h2>
+                    </div>
+                    <p>Casual wear</p>
+                </div>
+                <div class="categories_section_right_blog"
+                    data-category="traditional"
+                    data-gender="women">
+                    <button class="buy_now_btn">Buy Now</button>
+                    <i class="ri-poker-hearts-fill"></i>
+                    <img src="assets/Frame 2799.jpg" alt="Saree">
+                    <div>
+                        <h2>Saree</h2>
+                        <h2>$800</h2>
+                    </div>
+                    <p>Casual wear</p>
+                </div>
+                <div class="categories_section_right_blog"
+                    data-category="traditional"
+                    data-gender="women">
+                    <button class="buy_now_btn">Buy Now</button>
+                    <i class="ri-poker-hearts-fill"></i>
+                    <img src="assets/Frame 2839.jpg" alt="T-Shirt & jean">
+                    <div>
+                        <h2>T-Shirt & jean</h2>
+                        <h2>$800</h2>
+                    </div>
+                    <p>Casual wear</p>
+                </div>
+                <div class="categories_section_right_blog"
+                    data-category="traditional"
+                    data-gender="women">
+                    <button class="buy_now_btn">Buy Now</button>
+                    <i class="ri-poker-hearts-fill"></i>
+                    <img src="assets/Frame 2837.jpg" alt="T-Shirt & jean">
+                    <div>
+                        <h2>T-Shirt & jean</h2>
+                        <h2>$800</h2>
+                    </div>
+                    <p>Casual wear</p>
+                </div>
+                <div class="categories_section_right_blog"
+                    data-category="traditional"
+                    data-gender="women">
+                    <button class="buy_now_btn">Buy Now</button>
+                    <i class="ri-poker-hearts-fill"></i>
+                    <img src="assets/Frame 2799.jpg" alt="Saree">
+                    <div>
+                        <h2>Saree</h2>
+                        <h2>$800</h2>
+                    </div>
+                    <p>Casual wear</p>
+                </div>
+                <div class="categories_section_right_blog"
+                    data-category="traditional"
+                    data-gender="women">
+                    <button class="buy_now_btn">Buy Now</button>
+                    <i class="ri-poker-hearts-fill"></i>
+                    <img src="assets/Frame 2803.jpg" alt="T-Shirt & jean">
+                    <div>
+                        <h2>T-Shirt & jean</h2>
+                        <h2>$800</h2>
+                    </div>
+                    <p>Casual wear</p>
+                </div>
+                <div class="categories_section_right_blog"
+                    data-category="traditional"
+                    data-gender="women">
+                    <button class="buy_now_btn">Buy Now</button>
+                    <i class="ri-poker-hearts-fill"></i>
+                    <img src="assets/Frame 2840.jpg" alt="T-Shirt & jean">
+                    <div>
+                        <h2>T-Shirt & jean</h2>
+                        <h2>$800</h2>
+                    </div>
+                    <p>Casual wear</p>
+                </div>
+                <div class="categories_section_right_blog"
+                    data-category="traditional"
+                    data-gender="women">
+                    <button class="buy_now_btn">Buy Now</button>
+                    <i class="ri-poker-hearts-fill"></i>
+                    <img src="assets/Frame 2837.jpg" alt="T-Shirt & jean">
+                    <div>
+                        <h2>T-Shirt & jean</h2>
+                        <h2>$800</h2>
+                    </div>
+                    <p>Casual wear</p>
+                </div>
+                <!-- ===================== TRADITIONAL(KIDS) ===================== -->
+                <div class="categories_section_right_blog"
+                    data-category="traditional"
+                    data-gender="kids">
+                    <button class="buy_now_btn">Buy Now</button>
+                    <i class="ri-poker-hearts-fill"></i>
+                    <img src="assets/Frame 2841.jpg" alt="T-Shirt & jean">
+                    <div>
+                        <h2>T-Shirt & jean</h2>
+                        <h2>$800</h2>
+                    </div>
+                    <p>Casual wear</p>
+                </div>
+                <div class="categories_section_right_blog"
+                    data-category="traditional"
+                    data-gender="kids">
+                    <button class="buy_now_btn">Buy Now</button>
+                    <i class="ri-poker-hearts-fill"></i>
+                    <img src="assets/Frame 2842.jpg" alt="T-Shirt & jean">
+                    <div>
+                        <h2>T-Shirt & jean</h2>
+                        <h2>$800</h2>
+                    </div>
+                    <p>Casual wear</p>
+                </div>
+                <div class="categories_section_right_blog"
+                    data-category="traditional"
+                    data-gender="kids">
+                    <button class="buy_now_btn">Buy Now</button>
+                    <i class="ri-poker-hearts-fill"></i>
+                    <img src="assets/Frame 2842.jpg" alt="T-Shirt & jean">
+                    <div>
+                        <h2>T-Shirt & jean</h2>
+                        <h2>$800</h2>
+                    </div>
+                    <p>Casual wear</p>
+                </div>
+                <div class="categories_section_right_blog"
+                    data-category="traditional"
+                    data-gender="kids">
+                    <button class="buy_now_btn">Buy Now</button>
+                    <i class="ri-poker-hearts-fill"></i>
+                    <img src="assets/Frame 2843.jpg" alt="T-Shirt & jean">
+                    <div>
+                        <h2>T-Shirt & jean</h2>
+                        <h2>$800</h2>
+                    </div>
+                    <p>Casual wear</p>
+                </div>
+                <div class="categories_section_right_blog"
+                    data-category="traditional"
+                    data-gender="kids">
+                    <button class="buy_now_btn">Buy Now</button>
+                    <i class="ri-poker-hearts-fill"></i>
+                    <img src="assets/Frame 2844.jpg" alt="T-Shirt & jean">
+                    <div>
+                        <h2>T-Shirt & jean</h2>
+                        <h2>$800</h2>
+                    </div>
+                    <p>Casual wear</p>
+                </div>
+                <div class="categories_section_right_blog"
+                    data-category="traditional"
+                    data-gender="kids">
+                    <button class="buy_now_btn">Buy Now</button>
+                    <i class="ri-poker-hearts-fill"></i>
+                    <img src="assets/Frame 2843.jpg" alt="T-Shirt & jean">
+                    <div>
+                        <h2>T-Shirt & jean</h2>
+                        <h2>$800</h2>
+                    </div>
+                    <p>Casual wear</p>
+                </div>
+                <div class="categories_section_right_blog"
+                    data-category="traditional"
+                    data-gender="kids">
+                    <button class="buy_now_btn">Buy Now</button>
+                    <i class="ri-poker-hearts-fill"></i>
+                    <img src="assets/Frame 2845.jpg" alt="T-Shirt & jean">
+                    <div>
+                        <h2>T-Shirt & jean</h2>
+                        <h2>$800</h2>
+                    </div>
+                    <p>Casual wear</p>
+                </div>
+                <div class="categories_section_right_blog"
+                    data-category="traditional"
+                    data-gender="kids">
+                    <button class="buy_now_btn">Buy Now</button>
+                    <i class="ri-poker-hearts-fill"></i>
+                    <img src="assets/Frame 2845.jpg" alt="T-Shirt & jean">
+                    <div>
+                        <h2>T-Shirt & jean</h2>
+                        <h2>$800</h2>
+                    </div>
+                    <p>Casual wear</p>
+                </div>
+                <div class="categories_section_right_blog"
+                    data-category="traditional"
+                    data-gender="kids">
+                    <button class="buy_now_btn">Buy Now</button>
+                    <i class="ri-poker-hearts-fill"></i>
+                    <img src="assets/Frame 2846.jpg" alt="T-Shirt & jean">
+                    <div>
+                        <h2>T-Shirt & jean</h2>
+                        <h2>$800</h2>
+                    </div>
+                    <p>Casual wear</p>
+                </div>
+                <div class="categories_section_right_blog"
+                    data-category="traditional"
+                    data-gender="kids">
+                    <button class="buy_now_btn">Buy Now</button>
+                    <i class="ri-poker-hearts-fill"></i>
+                    <img src="assets/Frame 2846.jpg" alt="T-Shirt & jean">
+                    <div>
+                        <h2>T-Shirt & jean</h2>
+                        <h2>$800</h2>
+                    </div>
+                    <p>Casual wear</p>
+                </div>
+                <div class="categories_section_right_blog"
+                    data-category="traditional"
+                    data-gender="kids">
+                    <button class="buy_now_btn">Buy Now</button>
+                    <i class="ri-poker-hearts-fill"></i>
+                    <img src="assets/Frame 2841.jpg" alt="T-Shirt & jean">
+                    <div>
+                        <h2>T-Shirt & jean</h2>
+                        <h2>$800</h2>
+                    </div>
+                    <p>Casual wear</p>
+                </div>
+                <div class="categories_section_right_blog"
+                    data-category="traditional"
+                    data-gender="kids">
+                    <button class="buy_now_btn">Buy Now</button>
+                    <i class="ri-poker-hearts-fill"></i>
+                    <img src="assets/Frame 2844.jpg" alt="T-Shirt & jean">
+                    <div>
+                        <h2>T-Shirt & jean</h2>
+                        <h2>$800</h2>
+                    </div>
+                    <p>Casual wear</p>
+                </div>
+                <!-- =====================  ===================== -->
+                <div class="categories_section_right_blog"
+                    data-category="casual"
+                    data-gender="men">
+                    <button class="buy_now_btn">Buy Now</button>
+                    <i class="ri-poker-hearts-fill"></i>
+                    <img src="assets/Frame 2817.jpg" alt="T-Shirt & jean">
+                    <div>
+                        <h2>T-Shirt & jean</h2>
+                        <h2>$800</h2>
+                    </div>
+                    <p>Casual wear</p>
+                </div>
+                <div class="categories_section_right_blog"
+                    data-category="casual"
+                    data-gender="men">
+                    <button class="buy_now_btn">Buy Now</button>
+                    <i class="ri-poker-hearts-fill"></i>
+                    <img src="assets/Frame 2817.jpg" alt="T-Shirt & jean">
+                    <div>
+                        <h2>T-Shirt & jean</h2>
+                        <h2>$800</h2>
+                    </div>
+                    <p>Casual wear</p>
+                </div>
+                <div class="categories_section_right_blog"
+                    data-category="casual"
+                    data-gender="men">
+                    <button class="buy_now_btn">Buy Now</button>
+                    <i class="ri-poker-hearts-fill"></i>
+                    <img src="assets/Frame 2818.jpg" alt="T-Shirt & jean">
+                    <div>
+                        <h2>T-Shirt & jean</h2>
+                        <h2>$800</h2>
+                    </div>
+                    <p>Casual wear</p>
+                </div>
+                <div class="categories_section_right_blog"
+                    data-category="casual"
+                    data-gender="men">
+                    <button class="buy_now_btn">Buy Now</button>
+                    <i class="ri-poker-hearts-fill"></i>
+                    <img src="assets/casual_men_image_1.jpg" alt="T-Shirt & jean">
+                    <div>
+                        <h2>T-Shirt & jean</h2>
+                        <h2>$800</h2>
+                    </div>
+                    <p>Casual wear</p>
+                </div>
+                <div class="categories_section_right_blog"
+                    data-category="casual"
+                    data-gender="men">
+                    <button class="buy_now_btn">Buy Now</button>
+                    <i class="ri-poker-hearts-fill"></i>
+                    <img src="assets/casual_men_image_1.jpg" alt="T-Shirt & jean">
+                    <div>
+                        <h2>T-Shirt & jean</h2>
+                        <h2>$800</h2>
+                    </div>
+                    <p>Casual wear</p>
+                </div>
+                <div class="categories_section_right_blog"
+                    data-category="casual"
+                    data-gender="men">
+                    <button class="buy_now_btn">Buy Now</button>
+                    <i class="ri-poker-hearts-fill"></i>
+                    <img src="assets/Frame 2819.jpg" alt="T-Shirt & jean">
+                    <div>
+                        <h2>T-Shirt & jean</h2>
+                        <h2>$800</h2>
+                    </div>
+                    <p>Casual wear</p>
+                </div>
+                <div class="categories_section_right_blog"
+                    data-category="casual"
+                    data-gender="men">
+                    <button class="buy_now_btn">Buy Now</button>
+                    <i class="ri-poker-hearts-fill"></i>
+                    <img src="assets/Frame 2820.jpg" alt="T-Shirt & jean">
+                    <div>
+                        <h2>T-Shirt & jean</h2>
+                        <h2>$800</h2>
+                    </div>
+                    <p>Casual wear</p>
+                </div>
+                <div class="categories_section_right_blog"
+                    data-category="casual"
+                    data-gender="men">
+                    <button class="buy_now_btn">Buy Now</button>
+                    <i class="ri-poker-hearts-fill"></i>
+                    <img src="assets/Frame 2820.jpg" alt="T-Shirt & jean">
+                    <div>
+                        <h2>T-Shirt & jean</h2>
+                        <h2>$800</h2>
+                    </div>
+                    <p>Casual wear</p>
+                </div>
+                <div class="categories_section_right_blog"
+                    data-category="casual"
+                    data-gender="men">
+                    <button class="buy_now_btn">Buy Now</button>
+                    <i class="ri-poker-hearts-fill"></i>
+                    <img src="assets/Frame 2821.jpg" alt="T-Shirt & jean">
+                    <div>
+                        <h2>T-Shirt & jean</h2>
+                        <h2>$800</h2>
+                    </div>
+                    <p>Casual wear</p>
+                </div>
+                <div class="categories_section_right_blog"
+                    data-category="casual"
+                    data-gender="men">
+                    <button class="buy_now_btn">Buy Now</button>
+                    <i class="ri-poker-hearts-fill"></i>
+                    <img src="assets/Frame 2820.jpg" alt="T-Shirt & jean">
+                    <div>
+                        <h2>T-Shirt & jean</h2>
+                        <h2>$800</h2>
+                    </div>
+                    <p>Casual wear</p>
+                </div>
+                <div class="categories_section_right_blog"
+                    data-category="casual"
+                    data-gender="men">
+                    <button class="buy_now_btn">Buy Now</button>
+                    <i class="ri-poker-hearts-fill"></i>
+                    <img src="assets/Frame 2820.jpg" alt="T-Shirt & jean">
+                    <div>
+                        <h2>T-Shirt & jean</h2>
+                        <h2>$800</h2>
+                    </div>
+                    <p>Casual wear</p>
+                </div>
+                <div class="categories_section_right_blog"
+                    data-category="casual"
+                    data-gender="men">
+                    <button class="buy_now_btn">Buy Now</button>
+                    <i class="ri-poker-hearts-fill"></i>
+                    <img src="assets/Frame 2821.jpg" alt="T-Shirt & jean">
+                    <div>
+                        <h2>T-Shirt & jean</h2>
+                        <h2>$800</h2>
+                    </div>
+                    <p>Casual wear</p>
+                </div>
+                <!-- ===================== CASUAL(WOMEN) ===================== -->
+                <div class="categories_section_right_blog"
+                    data-category="casual"
+                    data-gender="women">
+                    <button class="buy_now_btn">Buy Now</button>
+                    <i class="ri-poker-hearts-fill"></i>
+                    <img src="assets/casual_women_image_1.jpg" alt="T-Shirt & jean">
+                    <div>
+                        <h2>T-Shirt & jean</h2>
+                        <h2>$800</h2>
+                    </div>
+                    <p>Casual wear</p>
+                </div>
+                <div class="categories_section_right_blog"
+                    data-category="casual"
+                    data-gender="women">
+                    <button class="buy_now_btn">Buy Now</button>
+                    <i class="ri-poker-hearts-fill"></i>
+                    <img src="assets/casual_women_image_1.jpg" alt="T-Shirt & jean">
+                    <div>
+                        <h2>T-Shirt & jean</h2>
+                        <h2>$800</h2>
+                    </div>
+                    <p>Casual wear</p>
+                </div>
+                <div class="categories_section_right_blog"
+                    data-category="casual"
+                    data-gender="women">
+                    <button class="buy_now_btn">Buy Now</button>
+                    <i class="ri-poker-hearts-fill"></i>
+                    <img src="assets/Frame 2822.jpg" alt="T-Shirt & jean">
+                    <div>
+                        <h2>T-Shirt & jean</h2>
+                        <h2>$800</h2>
+                    </div>
+                    <p>Casual wear</p>
+                </div>
+                <div class="categories_section_right_blog"
+                    data-category="casual"
+                    data-gender="women">
+                    <button class="buy_now_btn">Buy Now</button>
+                    <i class="ri-poker-hearts-fill"></i>
+                    <img src="assets/Frame 2824.jpg" alt="T-Shirt & jean">
+                    <div>
+                        <h2>T-Shirt & jean</h2>
+                        <h2>$800</h2>
+                    </div>
+                    <p>Casual wear</p>
+                </div>
+                <div class="categories_section_right_blog"
+                    data-category="casual"
+                    data-gender="women">
+                    <button class="buy_now_btn">Buy Now</button>
+                    <i class="ri-poker-hearts-fill"></i>
+                    <img src="assets/Frame 2823.jpg" alt="T-Shirt & jean">
+                    <div>
+                        <h2>T-Shirt & jean</h2>
+                        <h2>$800</h2>
+                    </div>
+                    <p>Casual wear</p>
+                </div>
+                <div class="categories_section_right_blog"
+                    data-category="casual"
+                    data-gender="women">
+                    <button class="buy_now_btn">Buy Now</button>
+                    <i class="ri-poker-hearts-fill"></i>
+                    <img src="assets/Frame 2823.jpg" alt="T-Shirt & jean">
+                    <div>
+                        <h2>T-Shirt & jean</h2>
+                        <h2>$800</h2>
+                    </div>
+                    <p>Casual wear</p>
+                </div>
+                <div class="categories_section_right_blog"
+                    data-category="casual"
+                    data-gender="women">
+                    <button class="buy_now_btn">Buy Now</button>
+                    <i class="ri-poker-hearts-fill"></i>
+                    <img src="assets/Frame 2826.jpg" alt="T-Shirt & jean">
+                    <div>
+                        <h2>T-Shirt & jean</h2>
+                        <h2>$800</h2>
+                    </div>
+                    <p>Casual wear</p>
+                </div>
+                <div class="categories_section_right_blog"
+                    data-category="casual"
+                    data-gender="women">
+                    <button class="buy_now_btn">Buy Now</button>
+                    <i class="ri-poker-hearts-fill"></i>
+                    <img src="assets/Frame 2825.jpg" alt="T-Shirt & jean">
+                    <div>
+                        <h2>T-Shirt & jean</h2>
+                        <h2>$800</h2>
+                    </div>
+                    <p>Casual wear</p>
+                </div>
+                <div class="categories_section_right_blog"
+                    data-category="casual"
+                    data-gender="women">
+                    <button class="buy_now_btn">Buy Now</button>
+                    <i class="ri-poker-hearts-fill"></i>
+                    <img src="assets/Frame 2825.jpg" alt="T-Shirt & jean">
+                    <div>
+                        <h2>T-Shirt & jean</h2>
+                        <h2>$800</h2>
+                    </div>
+                    <p>Casual wear</p>
+                </div>
+                <div class="categories_section_right_blog"
+                    data-category="casual"
+                    data-gender="women">
+                    <button class="buy_now_btn">Buy Now</button>
+                    <i class="ri-poker-hearts-fill"></i>
+                    <img src="assets/Frame 2826.jpg" alt="T-Shirt & jean">
+                    <div>
+                        <h2>T-Shirt & jean</h2>
+                        <h2>$800</h2>
+                    </div>
+                    <p>Casual wear</p>
+                </div>
+                <div class="categories_section_right_blog"
+                    data-category="casual"
+                    data-gender="women">
+                    <button class="buy_now_btn">Buy Now</button>
+                    <i class="ri-poker-hearts-fill"></i>
+                    <img src="assets/Frame 2824.jpg" alt="T-Shirt & jean">
+                    <div>
+                        <h2>T-Shirt & jean</h2>
+                        <h2>$800</h2>
+                    </div>
+                    <p>Casual wear</p>
+                </div>
+                <div class="categories_section_right_blog"
+                    data-category="casual"
+                    data-gender="women">
+                    <button class="buy_now_btn">Buy Now</button>
+                    <i class="ri-poker-hearts-fill"></i>
+                    <img src="assets/Frame 2822.jpg" alt="T-Shirt & jean">
+                    <div>
+                        <h2>T-Shirt & jean</h2>
+                        <h2>$800</h2>
+                    </div>
+                    <p>Casual wear</p>
+                </div>
+                <!-- ===================== CASUAL(KIDS) ===================== -->
+                <div class="categories_section_right_blog"
+                    data-category="casual"
+                    data-gender="kids">
+                    <button class="buy_now_btn">Buy Now</button>
+                    <i class="ri-poker-hearts-fill"></i>
+                    <img src="assets/Frame 2702.jpg" alt="T-Shirt & jean">
+                    <div>
+                        <h2>T-Shirt & jean</h2>
+                        <h2>$800</h2>
+                    </div>
+                    <p>Casual wear</p>
+                </div>
+                <div class="categories_section_right_blog"
+                    data-category="casual"
+                    data-gender="kids">
+                    <button class="buy_now_btn">Buy Now</button>
+                    <i class="ri-poker-hearts-fill"></i>
+                    <img src="assets/Frame 2830.jpg" alt="T-Shirt & jean">
+                    <div>
+                        <h2>T-Shirt & jean</h2>
+                        <h2>$800</h2>
+                    </div>
+                    <p>Casual wear</p>
+                </div>
+                <div class="categories_section_right_blog"
+                    data-category="casual"
+                    data-gender="kids">
+                    <button class="buy_now_btn">Buy Now</button>
+                    <i class="ri-poker-hearts-fill"></i>
+                    <img src="assets/Frame 2702.jpg" alt="T-Shirt & jean">
+                    <div>
+                        <h2>T-Shirt & jean</h2>
+                        <h2>$800</h2>
+                    </div>
+                    <p>Casual wear</p>
+                </div>
+                <div class="categories_section_right_blog"
+                    data-category="casual"
+                    data-gender="kids">
+                    <button class="buy_now_btn">Buy Now</button>
+                    <i class="ri-poker-hearts-fill"></i>
+                    <img src="assets/Frame 2828.jpg" alt="T-Shirt & jean">
+                    <div>
+                        <h2>T-Shirt & jean</h2>
+                        <h2>$800</h2>
+                    </div>
+                    <p>Casual wear</p>
+                </div>
+                <div class="categories_section_right_blog"
+                    data-category="casual"
+                    data-gender="kids">
+                    <button class="buy_now_btn">Buy Now</button>
+                    <i class="ri-poker-hearts-fill"></i>
+                    <img src="assets/Frame 2831.jpg" alt="T-Shirt & jean">
+                    <div>
+                        <h2>T-Shirt & jean</h2>
+                        <h2>$800</h2>
+                    </div>
+                    <p>Casual wear</p>
+                </div>
+                <div class="categories_section_right_blog"
+                    data-category="casual"
+                    data-gender="kids">
+                    <button class="buy_now_btn">Buy Now</button>
+                    <i class="ri-poker-hearts-fill"></i>
+                    <img src="assets/Frame 2829.jpg" alt="T-Shirt & jean">
+                    <div>
+                        <h2>T-Shirt & jean</h2>
+                        <h2>$800</h2>
+                    </div>
+                    <p>Casual wear</p>
+                </div>
+                <div class="categories_section_right_blog"
+                    data-category="casual"
+                    data-gender="kids">
+                    <button class="buy_now_btn">Buy Now</button>
+                    <i class="ri-poker-hearts-fill"></i>
+                    <img src="assets/Frame 2830.jpg" alt="T-Shirt & jean">
+                    <div>
+                        <h2>T-Shirt & jean</h2>
+                        <h2>$800</h2>
+                    </div>
+                    <p>Casual wear</p>
+                </div>
+                <div class="categories_section_right_blog"
+                    data-category="casual"
+                    data-gender="kids">
+                    <button class="buy_now_btn">Buy Now</button>
+                    <i class="ri-poker-hearts-fill"></i>
+                    <img src="assets/Frame 2831.jpg" alt="T-Shirt & jean">
+                    <div>
+                        <h2>T-Shirt & jean</h2>
+                        <h2>$800</h2>
+                    </div>
+                    <p>Casual wear</p>
+                </div>
+                <div class="categories_section_right_blog"
+                    data-category="casual"
+                    data-gender="kids">
+                    <button class="buy_now_btn">Buy Now</button>
+                    <i class="ri-poker-hearts-fill"></i>
+                    <img src="assets/Frame 2816.jpg" alt="T-Shirt & jean">
+                    <div>
+                        <h2>T-Shirt & jean</h2>
+                        <h2>$800</h2>
+                    </div>
+                    <p>Casual wear</p>
+                </div>
+                <div class="categories_section_right_blog"
+                    data-category="casual"
+                    data-gender="kids">
+                    <button class="buy_now_btn">Buy Now</button>
+                    <i class="ri-poker-hearts-fill"></i>
+                    <img src="assets/Frame 2831.jpg" alt="T-Shirt & jean">
+                    <div>
+                        <h2>T-Shirt & jean</h2>
+                        <h2>$800</h2>
+                    </div>
+                    <p>Casual wear</p>
+                </div>
+                <div class="categories_section_right_blog"
+                    data-category="casual"
+                    data-gender="kids">
+                    <button class="buy_now_btn">Buy Now</button>
+                    <i class="ri-poker-hearts-fill"></i>
+                    <img src="assets/Frame 2831.jpg" alt="T-Shirt & jean">
+                    <div>
+                        <h2>T-Shirt & jean</h2>
+                        <h2>$800</h2>
+                    </div>
+                    <p>Casual wear</p>
+                </div>
+                <div class="categories_section_right_blog"
+                    data-category="casual"
+                    data-gender="kids">
+                    <button class="buy_now_btn">Buy Now</button>
+                    <i class="ri-poker-hearts-fill"></i>
+                    <img src="assets/Frame 2816.jpg" alt="T-Shirt & jean">
+                    <div>
+                        <h2>T-Shirt & jean</h2>
+                        <h2>$800</h2>
+                    </div>
+                    <p>Casual wear</p>
+                </div>
+                <!-- ===================== FORMAL(MEN) ===================== -->
+                <div class="categories_section_right_blog"
+                    data-category="formal"
+                    data-gender="men">
+                    <button class="buy_now_btn">Buy Now</button>
+                    <i class="ri-poker-hearts-fill"></i>
+                    <img src="assets/Frame 2706.jpg" alt="T-Shirt & jean">
+                    <div>
+                        <h2>T-Shirt & jean</h2>
+                        <h2>$800</h2>
+                    </div>
+                    <p>Casual wear</p>
+                </div>
+                <div class="categories_section_right_blog"
+                    data-category="formal"
+                    data-gender="men">
+                    <button class="buy_now_btn">Buy Now</button>
+                    <i class="ri-poker-hearts-fill"></i>
+                    <img src="assets/Frame 2706.jpg" alt="T-Shirt & jean">
+                    <div>
+                        <h2>T-Shirt & jean</h2>
+                        <h2>$800</h2>
+                    </div>
+                    <p>Casual wear</p>
+                </div>
+                <div class="categories_section_right_blog"
+                    data-category="formal"
+                    data-gender="men">
+                    <button class="buy_now_btn">Buy Now</button>
+                    <i class="ri-poker-hearts-fill"></i>
+                    <img src="assets/Frame 2847.jpg" alt="T-Shirt & jean">
+                    <div>
+                        <h2>T-Shirt & jean</h2>
+                        <h2>$800</h2>
+                    </div>
+                    <p>Casual wear</p>
+                </div>
+                <div class="categories_section_right_blog"
+                    data-category="formal"
+                    data-gender="men">
+                    <button class="buy_now_btn">Buy Now</button>
+                    <i class="ri-poker-hearts-fill"></i>
+                    <img src="assets/Frame 2848.jpg" alt="T-Shirt & jean">
+                    <div>
+                        <h2>T-Shirt & jean</h2>
+                        <h2>$800</h2>
+                    </div>
+                    <p>Casual wear</p>
+                </div>
+                <div class="categories_section_right_blog"
+                    data-category="formal"
+                    data-gender="men">
+                    <button class="buy_now_btn">Buy Now</button>
+                    <i class="ri-poker-hearts-fill"></i>
+                    <img src="assets/Frame 2848.jpg" alt="T-Shirt & jean">
+                    <div>
+                        <h2>T-Shirt & jean</h2>
+                        <h2>$800</h2>
+                    </div>
+                    <p>Casual wear</p>
+                </div>
+                <div class="categories_section_right_blog"
+                    data-category="formal"
+                    data-gender="men">
+                    <button class="buy_now_btn">Buy Now</button>
+                    <i class="ri-poker-hearts-fill"></i>
+                    <img src="assets/Frame 2849.jpg" alt="T-Shirt & jean">
+                    <div>
+                        <h2>T-Shirt & jean</h2>
+                        <h2>$800</h2>
+                    </div>
+                    <p>Casual wear</p>
+                </div>
+                <div class="categories_section_right_blog"
+                    data-category="formal"
+                    data-gender="men">
+                    <button class="buy_now_btn">Buy Now</button>
+                    <i class="ri-poker-hearts-fill"></i>
+                    <img src="assets/Frame 2850.jpg" alt="T-Shirt & jean">
+                    <div>
+                        <h2>T-Shirt & jean</h2>
+                        <h2>$800</h2>
+                    </div>
+                    <p>Casual wear</p>
+                </div>
+                <div class="categories_section_right_blog"
+                    data-category="formal"
+                    data-gender="men">
+                    <button class="buy_now_btn">Buy Now</button>
+                    <i class="ri-poker-hearts-fill"></i>
+                    <img src="assets/Frame 2850.jpg" alt="T-Shirt & jean">
+                    <div>
+                        <h2>T-Shirt & jean</h2>
+                        <h2>$800</h2>
+                    </div>
+                    <p>Casual wear</p>
+                </div>
+                <div class="categories_section_right_blog"
+                    data-category="formal"
+                    data-gender="men">
+                    <button class="buy_now_btn">Buy Now</button>
+                    <i class="ri-poker-hearts-fill"></i>
+                    <img src="assets/formal_men_image_1.jpg" alt="T-Shirt & jean">
+                    <div>
+                        <h2>T-Shirt & jean</h2>
+                        <h2>$800</h2>
+                    </div>
+                    <p>Casual wear</p>
+                </div>
+                <div class="categories_section_right_blog"
+                    data-category="formal"
+                    data-gender="men">
+                    <button class="buy_now_btn">Buy Now</button>
+                    <i class="ri-poker-hearts-fill"></i>
+                    <img src="assets/Frame 2847.jpg" alt="T-Shirt & jean">
+                    <div>
+                        <h2>T-Shirt & jean</h2>
+                        <h2>$800</h2>
+                    </div>
+                    <p>Casual wear</p>
+                </div>
+                <div class="categories_section_right_blog"
+                    data-category="formal"
+                    data-gender="men">
+                    <button class="buy_now_btn">Buy Now</button>
+                    <i class="ri-poker-hearts-fill"></i>
+                    <img src="assets/formal_men_image_1.jpg" alt="T-Shirt & jean">
+                    <div>
+                        <h2>T-Shirt & jean</h2>
+                        <h2>$800</h2>
+                    </div>
+                    <p>Casual wear</p>
+                </div>
+                <div class="categories_section_right_blog"
+                    data-category="formal"
+                    data-gender="men">
+                    <button class="buy_now_btn">Buy Now</button>
+                    <i class="ri-poker-hearts-fill"></i>
+                    <img src="assets/Frame 2849.jpg" alt="T-Shirt & jean">
+                    <div>
+                        <h2>T-Shirt & jean</h2>
+                        <h2>$800</h2>
+                    </div>
+                    <p>Casual wear</p>
+                </div>
+                <!-- ===================== FORMAL(WOMEN) ===================== -->
+                <div class="categories_section_right_blog"
+                    data-category="formal"
+                    data-gender="women">
+                    <button class="buy_now_btn">Buy Now</button>
+                    <i class="ri-poker-hearts-fill"></i>
+                    <img src="assets/Frame 2851.jpg" alt="T-Shirt & jean">
+                    <div>
+                        <h2>T-Shirt & jean</h2>
+                        <h2>$800</h2>
+                    </div>
+                    <p>Casual wear</p>
+                </div>
+                <div class="categories_section_right_blog"
+                    data-category="formal"
+                    data-gender="women">
+                    <button class="buy_now_btn">Buy Now</button>
+                    <i class="ri-poker-hearts-fill"></i>
+                    <img src="assets/Frame 2851.jpg" alt="T-Shirt & jean">
+                    <div>
+                        <h2>T-Shirt & jean</h2>
+                        <h2>$800</h2>
+                    </div>
+                    <p>Casual wear</p>
+                </div>
+                <div class="categories_section_right_blog"
+                    data-category="formal"
+                    data-gender="women">
+                    <button class="buy_now_btn">Buy Now</button>
+                    <i class="ri-poker-hearts-fill"></i>
+                    <img src="assets/section_2_image_4.jpg" alt="T-Shirt & jean">
+                    <div>
+                        <h2>T-Shirt & jean</h2>
+                        <h2>$800</h2>
+                    </div>
+                    <p>Casual wear</p>
+                </div>
+                <div class="categories_section_right_blog"
+                    data-category="formal"
+                    data-gender="women">
+                    <button class="buy_now_btn">Buy Now</button>
+                    <i class="ri-poker-hearts-fill"></i>
+                    <img src="assets/Frame 2852.jpg" alt="T-Shirt & jean">
+                    <div>
+                        <h2>T-Shirt & jean</h2>
+                        <h2>$800</h2>
+                    </div>
+                    <p>Casual wear</p>
+                </div>
+                <div class="categories_section_right_blog"
+                    data-category="formal"
+                    data-gender="women">
+                    <button class="buy_now_btn">Buy Now</button>
+                    <i class="ri-poker-hearts-fill"></i>
+                    <img src="assets/Frame 2853.jpg" alt="T-Shirt & jean">
+                    <div>
+                        <h2>T-Shirt & jean</h2>
+                        <h2>$800</h2>
+                    </div>
+                    <p>Casual wear</p>
+                </div>
+                <div class="categories_section_right_blog"
+                    data-category="formal"
+                    data-gender="women">
+                    <button class="buy_now_btn">Buy Now</button>
+                    <i class="ri-poker-hearts-fill"></i>
+                    <img src="assets/Frame 2855.jpg" alt="T-Shirt & jean">
+                    <div>
+                        <h2>T-Shirt & jean</h2>
+                        <h2>$800</h2>
+                    </div>
+                    <p>Casual wear</p>
+                </div>
+                <div class="categories_section_right_blog"
+                    data-category="formal"
+                    data-gender="women">
+                    <button class="buy_now_btn">Buy Now</button>
+                    <i class="ri-poker-hearts-fill"></i>
+                    <img src="assets/Frame 2854.jpg" alt="T-Shirt & jean">
+                    <div>
+                        <h2>T-Shirt & jean</h2>
+                        <h2>$800</h2>
+                    </div>
+                    <p>Casual wear</p>
+                </div>
+                <div class="categories_section_right_blog"
+                    data-category="formal"
+                    data-gender="women">
+                    <button class="buy_now_btn">Buy Now</button>
+                    <i class="ri-poker-hearts-fill"></i>
+                    <img src="assets/Frame 2854.jpg" alt="T-Shirt & jean">
+                    <div>
+                        <h2>T-Shirt & jean</h2>
+                        <h2>$800</h2>
+                    </div>
+                    <p>Casual wear</p>
+                </div>
+                <div class="categories_section_right_blog"
+                    data-category="formal"
+                    data-gender="women">
+                    <button class="buy_now_btn">Buy Now</button>
+                    <i class="ri-poker-hearts-fill"></i>
+                    <img src="assets/Frame 2855.jpg" alt="T-Shirt & jean">
+                    <div>
+                        <h2>T-Shirt & jean</h2>
+                        <h2>$800</h2>
+                    </div>
+                    <p>Casual wear</p>
+                </div>
+                <div class="categories_section_right_blog"
+                    data-category="formal"
+                    data-gender="women">
+                    <button class="buy_now_btn">Buy Now</button>
+                    <i class="ri-poker-hearts-fill"></i>
+                    <img src="assets/Frame 2852.jpg" alt="T-Shirt & jean">
+                    <div>
+                        <h2>T-Shirt & jean</h2>
+                        <h2>$800</h2>
+                    </div>
+                    <p>Casual wear</p>
+                </div>
+                <div class="categories_section_right_blog"
+                    data-category="formal"
+                    data-gender="women">
+                    <button class="buy_now_btn">Buy Now</button>
+                    <i class="ri-poker-hearts-fill"></i>
+                    <img src="assets/section_2_image_4.jpg" alt="T-Shirt & jean">
+                    <div>
+                        <h2>T-Shirt & jean</h2>
+                        <h2>$800</h2>
+                    </div>
+                    <p>Casual wear</p>
+                </div>
+                <div class="categories_section_right_blog"
+                    data-category="formal"
+                    data-gender="women">
+                    <button class="buy_now_btn">Buy Now</button>
+                    <i class="ri-poker-hearts-fill"></i>
+                    <img src="assets/Frame 2853.jpg" alt="T-Shirt & jean">
+                    <div>
+                        <h2>T-Shirt & jean</h2>
+                        <h2>$800</h2>
+                    </div>
+                    <p>Casual wear</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===================== CATEGORIES SECTION BOTTOM BUTTON ===================== -->
+    <section class="categories_section_bottom_button">
+        <button onclick="window.location.href='index.html'"><i class="ri-arrow-left-long-line"></i> Back</button>
+    </section>
+
+    <!-- ===================== FOOTER ===================== -->
+    <footer>
+        <div class="footer_container">
+            <div class="footer_parts">
+                <h2>LUXE.</h2>
+                <p>
+                    Premium fashion for the modern connoisseur. Elevate your style with our curated collections.
+                </p>
+                <div>
+                    <i class="ri-facebook-circle-fill"></i>
+                    <i class="fa-brands fa-instagram"></i>
+                    <i class="ri-twitter-fill"></i>
+                    <i class="ri-facebook-fill"></i>
+                </div>
+            </div>
+            <div class="footer_parts">
+                <h2>Shop</h2>
+                <h3>Women</h3>
+                <h3>Men</h3>
+                <h3>Accessories</h3>
+                <h3>New Arrivals</h3>
+                <h3>Sale</h3>
+            </div>
+            <div class="footer_parts">
+                <h2>Help</h2>
+                <h3>Customer Service</h3>
+                <h3>My Account</h3>
+                <h3>Find a Store</h3>
+                <h3>Shipping & Returns</h3>
+                <h3>FAQ</h3>
+            </div>
+            <div class="footer_parts">
+                <h2>About</h2>
+                <h3>Our Story</h3>
+                <h3>Careers</h3>
+                <h3>Corporate Responsibility</h3>
+                <h3>Press</h3>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ===================== JAVASCRIPT ===================== -->
+    <script src="script.js"></script>
+</body>
+</html>
